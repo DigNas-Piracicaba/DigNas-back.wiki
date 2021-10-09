@@ -1,4 +1,4 @@
-Nos reunimos algumas vezes essa semana para entendermos melhor o que poderia ser feito em relação a solução problema a ser desenvolvida. Por atuar diretamente com pesquisa de usuário e criação de interfaces, sugeri ao grupo que realizássemos um trabalho de prototipação fragmentada com pequenas validações e já redirecionamentos para desenvolvimento.
+Nos reunimos algumas vezes essa semana para entendermos melhor o que poderia ser feito em relação a solução problema a ser desenvolvida. Por atuar diretamente com pesquisa de usuário e criação de interfaces, sugeri ao grupo que realizássemos um trabalho de prototipação fragmentada com pequenas validações e posteriormente passar para o desenvolvimento.
 
 Propus a criação de uma página web "camuflada", como um Pinterest, em que a mulher pudesse navegar sem o parceiro desconfiar que ela quer fazer uma denúncia, e então montei um protótipo de média fidelidade:
 (a foto centrar possui um botão de denúncia)

@@ -1,0 +1,1 @@
+10/10-16/10 - Discussão em grupo sobre construção da aplicação. Estudo de bootstrap e Angular. Participação no desenvolvimento da página de denúncia.

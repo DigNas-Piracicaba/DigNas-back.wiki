@@ -20,21 +20,21 @@ Sab (16h as 18h) - Humberto e Igor
 Email: dignas.esalq@gmail.com
 
 ## Sprint 1
-1. Vamos manter Javascript/Typescript com Angular + Bootstrap   
-2. Mudamos nosso kanban do Trello pro Github
-3. Fizemos um fluxograma do que seria a aplicação final   
+* Vamos manter Javascript/Typescript com Angular + Bootstrap   
+* Mudamos nosso kanban do Trello pro Github
+* Fizemos um fluxograma do que seria a aplicação final   
 ![Fluxograma](https://i.imgur.com/dMiN940.png)
-4. A ideia do PWA é interessante mas deixaremos pra fazer a integração depois.
-5. As principais tarefas da sprint são:   
-   a. Criar a página inicial na "vida real"   
-   b. Estudar mais sobre as tecnologias que a gente vai usar.   
-   c. Criar o protótipo da primeira versão da página inicial.   
-   d. Marcar uma próxima reunião.   
-6. Nós também vamos criar um email para o DigNas para criar um repositório de imagens no imgur
+* A ideia do PWA é interessante mas deixaremos pra fazer a integração depois.
+* As principais tarefas da sprint são:   
+    - Criar a página inicial na "vida real"   
+    - Estudar mais sobre as tecnologias que a gente vai usar.   
+    - Criar o protótipo da primeira versão da página inicial.   
+    - Marcar uma próxima reunião.   
+* Nós também criamos um email para o DigNas para criar um repositório de imagens no imgur
 
-## Sprint 2 
-1. Decidir se vamos começar pelo login ou pelo formulário   
-2. Ver o que já existe pronto de login   
-3. Ver como mascarar senha no Banco de Dados   
-4. Criar banco de dados para o projeto
-5. Dividir o login em tarefas menores
+## Sprint 2
+* Agendamento da reunião recorrente com as clientes   
+* Implementação do front do login e cadastro
+* Implementação do front da página inicial (pinterest)   
+* Discussão do método de denúncia que será usado
+* Prototipação da página principal

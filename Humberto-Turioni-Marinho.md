@@ -1,4 +1,7 @@
 Wiki Individual
 
 10/10-16/10 - Discussão em grupo sobre construção da aplicação. Estudo de bootstrap e Angular. Participação no desenvolvimento da página de denúncia.  
- 17/10-23/10 - Discussão de requisitos em reunião com o cliente e codificação htm da página da denúncia.
+17/10-23/10 - Discussão de requisitos em reunião com o cliente e codificação html da página da denúncia.
+24/10-30/10 - Desenvolvimento da página de cadastro em HTML.
+31/10-06/10 - Integração do CSS com o HTML da página de cadastro.
+07/10-13/10 -

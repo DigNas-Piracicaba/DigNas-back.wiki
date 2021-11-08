@@ -8,3 +8,12 @@ Estudo das tecnologias. Agendamento de nova reunião. Criação de fluxograma. C
 ## Ciclo 2
 **Semana 1**  
 Nessa semana agendamos as reuniões periódicas com as clientes. Quinzenalmente, às quartas-feiras as 19h. Tivemos muitas horas de discussão em grupo para decidir qual seria a forma mais segura de implementar o login sem que o cadastro se torne burocrático. 
+
+**Semana 2**  
+Nessa semana comecei a trabalhar na parte back-end do projeto. Arrumei o repositório e criei uma API "hello world". Além disso, pesquisei sobre bancos de dados relacionais e não-relacionais e em conjunto com a equipe decidimos por utilizar um banco não-relacional. Comecei a pesquisar sobre como vai ser feita a integração do front com o back e concluí que isso será feito com react.
+
+## Ciclo 3
+**Semana 1**  
+Essa semana eu utilizei principalmente para estudar como funciona o react, como criar um projeto, entre outras coisas, para desenvolver a habilidade de integrar front e back do sistema.
+
+**Semana 2**  

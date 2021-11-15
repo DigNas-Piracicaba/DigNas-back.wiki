@@ -17,3 +17,4 @@ Nessa semana comecei a trabalhar na parte back-end do projeto. Arrumei o reposit
 Essa semana eu utilizei principalmente para estudar como funciona o react, como criar um projeto, entre outras coisas, para desenvolver a habilidade de integrar front e back do sistema.
 
 **Semana 2**  
+Organização da hierarquia dos diretórios segundo a repository pattern. Conexão front-back através do botão submit no html. Instalação do mongo e criação de banco de dados local. Criação de API preparada para receber um novo cadastro e registrar essa usuária no banco de dados.

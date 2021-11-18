@@ -4,4 +4,5 @@ Wiki Individual
 17/10-23/10 - Discussão de requisitos em reunião com o cliente e codificação html da página da denúncia.
 24/10-30/10 - Desenvolvimento da página de cadastro em HTML.
 31/10-06/10 - Integração do CSS com o HTML da página de cadastro.
-07/10-13/10 -
+07/10-13/10 - Ajuste do css da página de formulário.
+14/11-20/11 - Reunião com o cliente, sincronização de repositório.

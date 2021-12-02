@@ -16,7 +16,7 @@
   Ajuste CSS da lending-page.
   Criação projeto Angular.
 
- ** Semana 2 **
+ **Semana 2**
   Criação das componentes footer, menu e home.
   Criação da componente lending-page
 

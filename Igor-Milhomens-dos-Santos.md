@@ -33,6 +33,9 @@
  **Semana 1**<br>
   Ajuste CSS da  horizontal tabs no componente home.<br>
   Equalizando repositório com o grupo.<br>
+  Ajuste CSS da  horizontal tabs para tela menor que 600px.<br>
+  Ajuste CSS da  imagem de tela dividida para tela menor que 600px e maior que 2000px.<br>
+
 
  **Semana  2**<br>
   

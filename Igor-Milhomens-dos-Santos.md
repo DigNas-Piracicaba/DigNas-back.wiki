@@ -1,7 +1,7 @@
 ## Ciclo 1
 **Semana 1**<br>
-Discussão com grupo para escolha da linguagem.
- Definição das linguagens JavaScript e  Angular. 
+  Discussão com grupo para escolha da linguagem.
+  Definição das linguagens JavaScript e  Angular. 
   Assim, comecei a estudar essas tecnologias. 
   Reunião com cliente para alinhamento de expectativa.
 

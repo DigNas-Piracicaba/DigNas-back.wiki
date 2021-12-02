@@ -33,6 +33,7 @@
  **Semana 1**<br>
   Ajuste CSS da  horizontal tabs no componente home.<br>
   Equalizando repositório com o grupo.<br>
+
  **Semana  2**<br>
   
 

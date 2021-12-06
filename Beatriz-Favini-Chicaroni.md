@@ -18,3 +18,10 @@ Essa semana eu utilizei principalmente para estudar como funciona o react, como 
 
 **Semana 2**  
 Organização da hierarquia dos diretórios segundo a repository pattern. Conexão front-back através do botão submit no html. Instalação do mongo e criação de banco de dados local. Criação de API preparada para receber um novo cadastro e registrar essa usuária no banco de dados.
+
+## Ciclo 4
+**Semana 1**  
+Nessa semana eu me dediquei a juntar os repositórios de front-end que estavam separados. Também utilizei um tempo para auxiliar o grupo com a utilização do git, principalmente sobre como atualizar os códigos locais e remotos. Nessa semana acabei aprendendo várias coisas sobre o framework angular.
+
+**Semana 2**  
+Essa semana foi utilizada para terminar de implementar o back-end que eu comecei na semana 2 do ciclo 3. Consegui completar a model e utilizar os dados coletados quando o usuário preenche o formulário implementado no front-end para alimentar o banco de dados.

@@ -6,3 +6,5 @@ Wiki Individual
 31/10-06/10 - Integração do CSS com o HTML da página de cadastro.
 07/10-13/10 - Ajuste do css da página de formulário.
 14/11-20/11 - Reunião com o cliente, sincronização de repositório.
+21/11-28/11 - Adição de campos no formulário
+29/11-03/12 - Sincronização e organização de todos os repositórios no Git e ajuste de css de formulário.

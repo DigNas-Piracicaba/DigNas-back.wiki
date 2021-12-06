@@ -37,6 +37,10 @@
   Ajuste CSS da  imagem de tela dividida para tela menor que 600px e maior que 2000px.<br>
   Inserido rotas na componente home.<br>
 
- **Semana  2**<br>
+ **Semana  2**<br> 
+  Reunião com o grupo para equalizar o repositório para apresentação.<br>
+  
+  
+
   
 

@@ -38,3 +38,20 @@ Email: dignas.esalq@gmail.com
 * Implementação do front da página inicial (pinterest)   
 * Discussão do método de denúncia que será usado
 * Prototipação da página principal
+
+## Sprint 3
+* Implementação do css do formulário
+* Implementação dos scripts em javascript do formulário
+* Adição de novos campos no formulário de acordo com o modelo fornecido
+* Criação da estrutura da página home
+* Divisão da parte superior da home
+* Criação das horizontal tabs na home
+* Estruturação da Repository Pattern do back-end
+* Integração front e back do formulário através do botão submit no html
+
+## Sprint 4
+* Ajustes no css do formulário
+* Integração do código dos repositórios [Dignas](https://github.com/DigNas-Piracicaba/Dignas) e [formulário](https://github.com/DigNas-Piracicaba/Formulario)
+* Ajuste no css das horizontal tabs da home
+* Implementação da responsividade da página home para telas menores que 600px e maiores que 2000px
+* Adição das rotas nos botões da home
